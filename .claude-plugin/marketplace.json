@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "claude-skills",
+  "description": "Agent skills by rifqioe for product, design and architecture work.",
+  "owner": {
+    "name": "rifqioe",
+    "url": "https://github.com/rifqioe"
+  },
+  "plugins": [
+    {
+      "name": "product-story-deck",
+      "source": {
+        "source": "github",
+        "repo": "rifqioe/product-story-deck"
+      },
+      "description": "Plan and build a product story deck in Slides: problem, concept, flow animations (general + detail, from HLDs via architecture-to-simple-flow), Figma prototypes (via figma-to-html-prototype) in device frames, scenario films, impact, next, roadmap. Use for any product, feature, AI assistant or flow presentation.",
+      "category": "presentation",
+      "tags": [
+        "slides",
+        "deck",
+        "product"
+      ]
+    },
+    {
+      "name": "figma-to-html-prototype",
+      "source": {
+        "source": "github",
+        "repo": "rifqioe/figma-to-html-prototype"
+      },
+      "description": "Turn Figma frames (figma.com links or exported PNGs) into an interactive, animated single-file HTML prototype (phone or laptop frame, demo autoplay, tap-through, free mode). Use whenever the user asks for a proto, prototype, demo flow, clickable mockup, or artifact from Figma screens, even without saying prototype.",
+      "category": "design",
+      "tags": [
+        "figma",
+        "prototype",
+        "html"
+      ]
+    },
+    {
+      "name": "architecture-to-simple-flow",
+      "source": {
+        "source": "github",
+        "repo": "rifqioe/architecture-to-simple-flow"
+      },
+      "description": "Turn a big, complicated architecture diagram (HLD, LLD, topology, network, data flow, sequence, draw.io, Mermaid, PlantUML, a screenshot or PDF page) into a small readable flow in two modes, General (plain role names) and Detail (real names with their role, like \"Atlas (Search Engine)\"), delivered as a whiteboard, a shareable page, a slide flow or Mermaid. Use whenever the user shares or mentions an HLD, topology or architecture picture and wants it simpler, explained to non-technical people, summarised, redrawn, put in a deck or on a board, even if they never say \"simplify\".",
+      "category": "diagram",
+      "tags": [
+        "architecture",
+        "hld",
+        "diagram"
+      ]
+    }
+  ]
+}
