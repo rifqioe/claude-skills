@@ -7,6 +7,7 @@ A plugin marketplace for Claude with my agent skills. Add it once, then install 
 | [product-story-deck](https://github.com/rifqioe/product-story-deck) | Plans and builds a product story deck: problem, concept, how it works (in plain words and in detail), prototypes on devices, impact, roadmap. Installs the two skills below with it. |
 | [figma-to-html-prototype](https://github.com/rifqioe/figma-to-html-prototype) | Turns Figma frames into an interactive, animated single-file HTML prototype in a phone or laptop frame. |
 | [architecture-to-simple-flow](https://github.com/rifqioe/architecture-to-simple-flow) | Turns a big architecture diagram (HLD, topology) into a simple flow in two views, General and Detail. |
+| [diagram-kit](https://github.com/rifqioe/diagram-kit) | Draws sequence and HLD (architecture) diagrams from a JSON/YAML spec, as .excalidraw, .svg, .png and .drawio. |
 
 ## Install
 
@@ -67,7 +68,7 @@ Start `claude` in a terminal, then type these in its chat:
 
 A skill can live in its own repo or inside this one.
 
-**In its own repo** (like the three above):
+**In its own repo** (like the ones above):
 
 1. Put `SKILL.md` at the root of the repo.
 2. Add `.claude-plugin/plugin.json` with at least `name`, `description` and `version`. If the skill uses other skills from this marketplace, list them in `dependencies`.

@@ -48,6 +48,21 @@
         "hld",
         "diagram"
       ]
+    },
+    {
+      "name": "diagram-kit",
+      "source": {
+        "source": "github",
+        "repo": "rifqioe/diagram-kit"
+      },
+      "description": "Generate sequence diagrams and HLD / architecture diagrams from a JSON or YAML spec, output as .excalidraw, .svg, .png and .drawio. Use when the user asks for a sequence diagram, flow between services, HLD, architecture diagram, or a draw.io / Excalidraw file from a description.",
+      "category": "diagram",
+      "tags": [
+        "sequence",
+        "hld",
+        "excalidraw",
+        "drawio"
+      ]
     }
   ]
 }
