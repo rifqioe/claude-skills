@@ -62,6 +62,7 @@ Start `claude` in a terminal, then type these in its chat:
 
 - Claude Code downloads the skills with git in the background, so git has to be installed. You don't run any git commands yourself.
 - Updates later: `claude plugin marketplace update claude-skills`, then `claude plugin update product-story-deck@claude-skills`.
+  If the update fails with `Host key verification failed` (no SSH key for GitHub), uninstall the plugin and install it again: the install falls back to HTTPS.
 - Remove: `claude plugin uninstall product-story-deck@claude-skills`.
 
 ## Adding a new skill
