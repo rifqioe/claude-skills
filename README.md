@@ -10,33 +10,58 @@ A plugin marketplace for Claude with my agent skills. Add it once, then install 
 
 ## Install
 
-### Claude Code
+Installing `product-story-deck` also installs `figma-to-html-prototype` and `architecture-to-simple-flow`. To install only one of those, use its name instead of `product-story-deck` in the commands below.
 
-Inside a session:
+Pick the way that matches where you use Claude.
 
-```
-/plugin marketplace add rifqioe/claude-skills
-/plugin install product-story-deck@claude-skills
-```
+### Option A: Terminal (PowerShell, Terminal, bash)
 
-Or from your terminal:
+This works for Claude Code and for the Code tab of the Claude desktop app, which share the same plugins. Type in a normal terminal, not in a Claude chat:
 
 ```bash
 claude plugin marketplace add rifqioe/claude-skills
 claude plugin install product-story-deck@claude-skills
 ```
 
-Installing `product-story-deck` also installs `figma-to-html-prototype` and `architecture-to-simple-flow`. To install only one of those, use its name instead, for example `/plugin install figma-to-html-prototype@claude-skills`.
+**Windows: `claude` is not recognized?** Claude Code is installed in `%USERPROFILE%\.local\bin`, which is often not on PATH. Run it by its full path in PowerShell:
 
-Run `/plugin` to browse everything in the marketplace. To get updates later: `claude plugin marketplace update claude-skills`.
+```powershell
+& "$HOME\.local\bin\claude.exe" plugin marketplace add rifqioe/claude-skills
+& "$HOME\.local\bin\claude.exe" plugin install product-story-deck@claude-skills
+```
 
-Claude Code downloads the skills with git in the background, so git has to be installed on your computer. You don't run any git commands yourself.
+To make plain `claude` work from now on, add that folder to your PATH once, then open a new PowerShell window:
 
-### Claude apps (claude.ai, desktop)
+```powershell
+[Environment]::SetEnvironmentVariable("Path", [Environment]::GetEnvironmentVariable("Path", "User") + ";$HOME\.local\bin", "User")
+```
+
+If there is no `claude.exe` there at all, install Claude Code first: `irm https://claude.ai/install.ps1 | iex`.
+
+Restart Claude Code (or start a new session in the desktop app) to load the skills. Check with `claude plugin list`.
+
+### Option B: Inside a Claude Code session in the terminal
+
+Start `claude` in a terminal, then type these in its chat:
+
+```
+/plugin marketplace add rifqioe/claude-skills
+/plugin install product-story-deck@claude-skills
+```
+
+`/plugin` commands are typed into Claude Code, not into PowerShell. In the Claude desktop app, `/plugin` only opens the official marketplace, so use option A or C there.
+
+### Option C: Claude apps (claude.ai, Claude desktop chat)
 
 1. Open Customize > Plugins.
 2. Choose Add > Add marketplace and enter `rifqioe/claude-skills`.
-3. Install the skills you want from the list.
+3. Install `product-story-deck` (or any skill you want) from the list.
+
+### Notes
+
+- Claude Code downloads the skills with git in the background, so git has to be installed. You don't run any git commands yourself.
+- Updates later: `claude plugin marketplace update claude-skills`, then `claude plugin update product-story-deck@claude-skills`.
+- Remove: `claude plugin uninstall product-story-deck@claude-skills`.
 
 ## Adding a new skill
 
