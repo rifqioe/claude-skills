@@ -8,6 +8,7 @@ A plugin marketplace for Claude with my agent skills. Add it once, then install 
 | [figma-to-html-prototype](https://github.com/rifqioe/figma-to-html-prototype) | Turns Figma frames into an interactive, animated single-file HTML prototype in a phone or laptop frame. |
 | [architecture-to-simple-flow](https://github.com/rifqioe/architecture-to-simple-flow) | Turns a big architecture diagram (HLD, topology) into a simple flow in two views, General and Detail. |
 | [diagram-kit](https://github.com/rifqioe/diagram-kit) | Draws sequence and HLD (architecture) diagrams from a JSON/YAML spec, as .excalidraw, .svg, .png and .drawio. |
+| [roblox-model-forge](https://github.com/rifqioe/roblox-model-forge) | Turns a reference image into a low-poly Roblox model split into colourable parts, in your own Blender (Hunyuan3D-2 makes the base shape), as one FBX with a palette. Fork of [UIverse's skill](https://github.com/VynoxGames/claude-roblox-blender-skill-uiverse) (MIT). |
 
 ## Install
 

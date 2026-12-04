@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "claude-skills",
-  "description": "Agent skills by rifqioe for product, design and architecture work.",
+  "description": "Agent skills by rifqioe for product, design, architecture and 3D/Roblox work.",
   "owner": {
     "name": "rifqioe",
     "url": "https://github.com/rifqioe"
@@ -62,6 +62,20 @@
         "hld",
         "excalidraw",
         "drawio"
+      ]
+    },
+    {
+      "name": "roblox-model-forge",
+      "source": {
+        "source": "github",
+        "repo": "rifqioe/roblox-model-forge"
+      },
+      "description": "Turn a reference image or reference sheet of a character, creature, pet or prop into a clean, low-poly Roblox model split into colourable parts, in your own Blender with a local image-to-3D model (Hunyuan3D-2), exported as one FBX with a colour palette. Fork of UIverse's claude-roblox-blender-skill-uiverse (MIT).",
+      "category": "3d",
+      "tags": [
+        "roblox",
+        "blender",
+        "3d-model"
       ]
     }
   ]
